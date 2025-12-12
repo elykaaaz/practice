@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Collectory — Contacts</title>
+  <meta name="description" content="Контактная информация и форма обратной связи.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Collectory — Contacts">
+  <meta property="og:description" content="Контактная информация и форма обратной связи.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="media-files/map.png">
+  <link rel="stylesheet" href="contacts.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+        <img src="./logo.png" alt="Logo" onerror="this.style.display='none'">
+        <div class="site-title">LEGO</div>
+    </div>
+    <nav class="nav" role="navigation" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li>
+          <a href="./forseller.html">For Seller ▾</a>
+          <div class="submenu">
+            <a href="./forseller.html">Overview</a><br>
+            <a href="seller-price-list.html">Advantages</a><br>
+            <a href="seller-price-list.html">Paid Services</a><br>
+            <a href="./forseller.html">FAQ</a>
+          </div>
+        </li>
+        <li>
+          <a href="for-buyer.html">For Buyer ▾</a>
+          <div class="submenu">
+            <a href="for-buyer.html">Overview</a><br>
+            <a href="for-buyer.html#advantages">Advantages</a><br>
+            <a href="for-buyer.html#faq">FAQ</a>
+          </div>
+        </li>
+        <li><a href="contacts.html">Contacts</a></li>
+      </ul>
+    </nav>
+    <div class="header-ctas">
+        <a id="btn-publish" class="btn" data-type="primary" href="./forseller.html">Publish</a>
+        <a id="btn-view" class="btn" data-type="ghost" href="for-buyer.html">View</a>
+    </div>
+</header>
+
+ <section class="categories-banner">
+    <img src="./images/joshua-earle-X_roZ7toBJY-unsplash.jpg" alt="Баннер с коллекционными товарами">
+</section>
+  <main class="container" role="main">
+<section class="card">
+  <h1>Contacts</h1>
+  <p class="lead">Связаться с нами можно через форму или по контактам ниже.</p>
+  <form id="contact-form" class="card" style="display:flex;flex-direction:column;gap:12px;max-width:1000px">
+    <label class="form-row"><span>Имя</span><input class="input" name="name" required></label>
+    <label class="form-row"><span>Email</span><input class="input" name="email" type="email" required></label>
+    <label class="form-row"><span>Сообщение</span><textarea class="input" name="message" rows="5" required></textarea></label>
+    <button class="btn" data-type="primary" type="submit">Отправить</button>
+  </form>
+  <div style="margin-top:18px">
+    <pre style="white-space:pre-wrap">КОНТАКТНАЯ ИНФОРМАЦИЯ:
+
+Электронная почта: support@example.com  
+Часы работы: Пн–Пт, с 9:00 до 18:00 (по местному времени)
+
+• Instagram:https://instagram.com/example  
+• Facebook: https://facebook.com/example  
+• Telegram: https://t.me/example  
+• X (бывший Twitter): https://x.com/example  
+• LinkedIn: https://linkedin.com/company/example</pre>
+  </div>
+  <div style="margin-top:12px">
+    <img src="./map.png" alt="Map" style="border-radius:10px;height: 400px;width: 100%;">
+  </div>
+</section>
+
+  </main>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Логотип -->
+    <div class="footer-logo">
+      <h2>LEGO</h2>
+      <p>Build LEGO — Build LIFE</p>
+    </div>
+
+    <!-- Навигация -->
+    <div class="footer-links">
+      <h3>Навигация</h3>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./forseller.html">For Seller</a></li>
+        <li><a href="./for-buyer.html">For Buyer</a></li>
+        <li><a href="./contacts.html">Contacts</a></li>
+      </ul>
+    </div>
+
+    <!-- Контакты -->
+    <div class="footer-contacts">
+      <h3>Связаться с нами</h3>
+      <p>📍 NY</p>
+      <p>📞 364-45</p>
+      <p>✉️  info@legoc.kz</p>
+    </div>
+
+    <!-- Соцсети -->
+    <div class="footer-socials">
+      <h3>Мы в соцсетях</h3>
+      <div class="social-icons">
+        <a href="#"><img src="./icons/brands/facebook-f.svg" alt="Facebook"></a>
+        <a href="#"><img src="./icons/brands/instagram.svg" alt="Instagram"></a>
+        <a href="#"><img src="./icons/brands/telegram.svg" alt="Telegram"></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Копирайт -->
+  <div class="footer-bottom">
+    <p>© 2025 LEGO. Все права защищены.</p>
+  </div>
+</footer>
+
+</body>
+</html>
