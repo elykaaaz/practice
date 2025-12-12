@@ -588,7 +588,7 @@ body{
   transition: .2s ease;
 }
 
-/* ----- BURGER ACTIVE (checkbox checked) ----- */
+
 .nav-toggle:checked + .burger span:nth-child(1) {
   transform: rotate(45deg) translateY(8px);
 }
@@ -599,7 +599,7 @@ body{
   transform: rotate(-45deg) translateY(-8px);
 }
 
-/* ----- MOBILE ----- */
+
 @media (max-width: 780px) {
   .burger {
     display: flex;
@@ -635,7 +635,7 @@ body{
     gap: 6px;
   }
 
-  /* Подменю всегда раскрыты */
+
   .submenu {
     position: static;
     box-shadow: none;
